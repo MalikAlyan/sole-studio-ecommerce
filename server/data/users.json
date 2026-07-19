@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "name": "Alyan Riaz",
+    "email": "alyanriaz123@gmail.com",
+    "password": "$2a$10$RxfTYm/AD9fzxlqIpS5ujunrgwXFK9t.vo53OBI3tQ2v2WuOYNVAC",
+    "role": "admin",
+    "createdAt": "2026-07-19T14:53:49.583Z"
+  }
+]

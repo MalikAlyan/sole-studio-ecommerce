@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-body antialiased;
+}
+
+::selection {
+  background-color: theme('colors.signal');
+  color: theme('colors.ink');
+}
+
+:focus-visible {
+  outline: 2px solid theme('colors.blueprint');
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: theme('colors.slate');
+  border-radius: 999px;
+}
+
+/* Blueprint corner ticks used on the spec-sheet overlay */
+.tick::before,
+.tick::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: theme('colors.ink');
+}
+
+.input {
+  @apply w-full rounded-sm border border-ink/15 bg-white px-3 py-2 font-mono text-sm placeholder:text-slate/60 focus:border-blueprint;
+}

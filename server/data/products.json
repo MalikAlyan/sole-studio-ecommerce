@@ -1,0 +1,604 @@
+[
+  {
+    "id": 1,
+    "name": "Strata Runner 2",
+    "brand": "STRATA",
+    "category": "Runners",
+    "price": 129,
+    "salePrice": null,
+    "colorway": "Chalk / Ink",
+    "bgColor": "#EDEAE2",
+    "accentColor": "#2F5EFF",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "STR-RN2-001",
+    "description": "A daily-trainer built for pavement miles. Strata Runner 2 pairs a responsive foam stack with a breathable engineered-knit upper, so it disappears underfoot on long runs and keeps up on rest-day errands.",
+    "specs": {
+      "weight": "255 g",
+      "drop": "8 mm",
+      "cushion": "Balanced",
+      "upper": "Engineered knit",
+      "outsole": "Carbon rubber",
+      "releaseYear": 2025
+    },
+    "stock": 33,
+    "rating": 4.6,
+    "reviewsCount": 218,
+    "featured": true,
+    "tags": [
+      "bestseller",
+      "everyday"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Arc Motion Max",
+    "brand": "ARC",
+    "category": "Runners",
+    "price": 159,
+    "salePrice": 119,
+    "colorway": "Volt / Graphite",
+    "bgColor": "#1E2124",
+    "accentColor": "#C7FF3E",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "ARC-MM-014",
+    "description": "Maximalist cushioning for the mileage chasers. A wide platform and rocker geometry keep turnover smooth even deep into long-run fatigue.",
+    "specs": {
+      "weight": "268 g",
+      "drop": "6 mm",
+      "cushion": "Max",
+      "upper": "Mesh + TPU cage",
+      "outsole": "Blown rubber",
+      "releaseYear": 2024
+    },
+    "stock": 12,
+    "rating": 4.8,
+    "reviewsCount": 341,
+    "featured": true,
+    "tags": [
+      "sale",
+      "long-distance"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Forge Court Low",
+    "brand": "FORGE",
+    "category": "Basketball",
+    "price": 149,
+    "salePrice": null,
+    "colorway": "Crimson / White",
+    "bgColor": "#F4E9E7",
+    "accentColor": "#C1443A",
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sku": "FRG-CL-102",
+    "description": "A low-cut court shoe with a torsional plate underfoot for quick direction changes and forefoot Zoom-style cushioning for first-step explosiveness.",
+    "specs": {
+      "weight": "312 g",
+      "drop": "10 mm",
+      "cushion": "Responsive",
+      "upper": "Synthetic leather",
+      "outsole": "Herringbone traction",
+      "releaseYear": 2025
+    },
+    "stock": 21,
+    "rating": 4.5,
+    "reviewsCount": 156,
+    "featured": false,
+    "tags": [
+      "court",
+      "low-top"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Forge Court High '89",
+    "brand": "FORGE",
+    "category": "Basketball",
+    "price": 179,
+    "salePrice": null,
+    "colorway": "Black / Amber",
+    "bgColor": "#191919",
+    "accentColor": "#E8A33D",
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "FRG-CH-089",
+    "description": "A retro high-top reissue with padded ankle collar and a rebuilt midsole that keeps the original silhouette but modernizes underfoot comfort.",
+    "specs": {
+      "weight": "368 g",
+      "drop": "12 mm",
+      "cushion": "Firm",
+      "upper": "Full-grain leather",
+      "outsole": "Solid rubber cupsole",
+      "releaseYear": 2023
+    },
+    "stock": 9,
+    "rating": 4.9,
+    "reviewsCount": 402,
+    "featured": true,
+    "tags": [
+      "retro",
+      "limited"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "GRVL Trail Pro",
+    "brand": "GRVL",
+    "category": "Trail",
+    "price": 169,
+    "salePrice": null,
+    "colorway": "Moss / Clay",
+    "bgColor": "#E7E4D8",
+    "accentColor": "#5C7A4E",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "GRVL-TP-220",
+    "description": "Aggressive 5mm lugs and a rock plate protect against technical terrain, while a gusseted tongue keeps grit out on exposed ridgelines.",
+    "specs": {
+      "weight": "289 g",
+      "drop": "4 mm",
+      "cushion": "Balanced",
+      "upper": "Ripstop mesh",
+      "outsole": "Sticky rubber lugs",
+      "releaseYear": 2025
+    },
+    "stock": 27,
+    "rating": 4.7,
+    "reviewsCount": 98,
+    "featured": true,
+    "tags": [
+      "waterproof-ready",
+      "technical"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "GRVL Ridge Mid",
+    "brand": "GRVL",
+    "category": "Trail",
+    "price": 189,
+    "salePrice": 149,
+    "colorway": "Slate / Rust",
+    "bgColor": "#DDD8CC",
+    "accentColor": "#A5573A",
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "GRVL-RM-311",
+    "description": "A mid-cut hiker with a supportive internal chassis for loaded packs, built to handle scree and shifting gravel without rolling underfoot.",
+    "specs": {
+      "weight": "402 g",
+      "drop": "6 mm",
+      "cushion": "Firm",
+      "upper": "Suede + ripstop",
+      "outsole": "Deep-lug carbon rubber",
+      "releaseYear": 2024
+    },
+    "stock": 15,
+    "rating": 4.4,
+    "reviewsCount": 73,
+    "featured": false,
+    "tags": [
+      "sale",
+      "hiking"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Nimbus Glide Skate",
+    "brand": "NIMBUS",
+    "category": "Skate",
+    "price": 89,
+    "salePrice": null,
+    "colorway": "Cream / Forest",
+    "bgColor": "#F1EEE4",
+    "accentColor": "#2F4739",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "NIM-GS-055",
+    "description": "A vulcanized sole built for board feel and grip tape durability, with reinforced ollie zones that hold up to daily flip tricks.",
+    "specs": {
+      "weight": "298 g",
+      "drop": "0 mm",
+      "cushion": "Flat / minimal",
+      "upper": "Canvas + suede toe cap",
+      "outsole": "Vulcanized rubber",
+      "releaseYear": 2024
+    },
+    "stock": 40,
+    "rating": 4.3,
+    "reviewsCount": 61,
+    "featured": false,
+    "tags": [
+      "skate",
+      "durable"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Nimbus Street Vulc",
+    "brand": "NIMBUS",
+    "category": "Skate",
+    "price": 95,
+    "salePrice": null,
+    "colorway": "Black / Black",
+    "bgColor": "#181818",
+    "accentColor": "#8B8680",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "NIM-SV-071",
+    "description": "Blacked-out and built to age well. Padded collar and tongue absorb impact through repeated landings.",
+    "specs": {
+      "weight": "305 g",
+      "drop": "0 mm",
+      "cushion": "Minimal",
+      "upper": "Suede",
+      "outsole": "Vulcanized gum rubber",
+      "releaseYear": 2023
+    },
+    "stock": 18,
+    "rating": 4.5,
+    "reviewsCount": 84,
+    "featured": false,
+    "tags": [
+      "skate",
+      "blackout"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Arc Lifestyle Low",
+    "brand": "ARC",
+    "category": "Lifestyle",
+    "price": 109,
+    "salePrice": null,
+    "colorway": "Bone / Sage",
+    "bgColor": "#EFEBE0",
+    "accentColor": "#8A9A7E",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "ARC-LL-140",
+    "description": "A clean everyday silhouette that trades performance tech for pared-back styling. Cork-look insole and minimal branding.",
+    "specs": {
+      "weight": "230 g",
+      "drop": "8 mm",
+      "cushion": "Soft",
+      "upper": "Canvas",
+      "outsole": "Cupsole",
+      "releaseYear": 2025
+    },
+    "stock": 46,
+    "rating": 4.2,
+    "reviewsCount": 129,
+    "featured": false,
+    "tags": [
+      "casual",
+      "everyday"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Strata City Slip",
+    "brand": "STRATA",
+    "category": "Lifestyle",
+    "price": 99,
+    "salePrice": 74,
+    "colorway": "Stone",
+    "bgColor": "#DEDAD0",
+    "accentColor": "#5B5750",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sku": "STR-CS-018",
+    "description": "No laces, no fuss. A stretch-knit collar and slip construction make this the shoe you reach for on airport days.",
+    "specs": {
+      "weight": "205 g",
+      "drop": "6 mm",
+      "cushion": "Soft",
+      "upper": "Stretch knit",
+      "outsole": "EVA cupsole",
+      "releaseYear": 2024
+    },
+    "stock": 22,
+    "rating": 4.1,
+    "reviewsCount": 57,
+    "featured": false,
+    "tags": [
+      "sale",
+      "slip-on"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Forge Point Guard",
+    "brand": "FORGE",
+    "category": "Basketball",
+    "price": 139,
+    "salePrice": null,
+    "colorway": "White / Royal",
+    "bgColor": "#F0F1F4",
+    "accentColor": "#2745C7",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "FRG-PG-063",
+    "description": "Built low and light for guards who live on quick cuts. A snug internal sleeve locks the midfoot down through direction changes.",
+    "specs": {
+      "weight": "294 g",
+      "drop": "9 mm",
+      "cushion": "Responsive",
+      "upper": "Engineered mesh",
+      "outsole": "Multi-directional traction",
+      "releaseYear": 2025
+    },
+    "stock": 30,
+    "rating": 4.6,
+    "reviewsCount": 112,
+    "featured": false,
+    "tags": [
+      "court",
+      "lightweight"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "GRVL Approach Lite",
+    "brand": "GRVL",
+    "category": "Trail",
+    "price": 139,
+    "salePrice": null,
+    "colorway": "Sand / Blue",
+    "bgColor": "#EAE2D0",
+    "accentColor": "#3A6EA5",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "GRVL-AL-402",
+    "description": "A lightweight approach shoe for scrambles and fast hikes, with a sticky rubber outsole rated for wet rock.",
+    "specs": {
+      "weight": "268 g",
+      "drop": "4 mm",
+      "cushion": "Firm",
+      "upper": "Ripstop + TPU overlays",
+      "outsole": "Sticky climbing rubber",
+      "releaseYear": 2025
+    },
+    "stock": 19,
+    "rating": 4.5,
+    "reviewsCount": 44,
+    "featured": false,
+    "tags": [
+      "technical",
+      "lightweight"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Nimbus Court Classic",
+    "brand": "NIMBUS",
+    "category": "Lifestyle",
+    "price": 84,
+    "salePrice": null,
+    "colorway": "White / Green",
+    "bgColor": "#F5F5F0",
+    "accentColor": "#3F6B4A",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sku": "NIM-CC-009",
+    "description": "The tennis-inspired classic that never left. Full-grain leather upper, minimal perforated toe box, gum outsole.",
+    "specs": {
+      "weight": "255 g",
+      "drop": "7 mm",
+      "cushion": "Soft",
+      "upper": "Full-grain leather",
+      "outsole": "Gum rubber cupsole",
+      "releaseYear": 2022
+    },
+    "stock": 55,
+    "rating": 4.4,
+    "reviewsCount": 267,
+    "featured": true,
+    "tags": [
+      "classic",
+      "everyday"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Arc Tempo Racer",
+    "brand": "ARC",
+    "category": "Runners",
+    "price": 199,
+    "salePrice": null,
+    "colorway": "Fuchsia / Black",
+    "bgColor": "#201C1E",
+    "accentColor": "#E23E8C",
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sku": "ARC-TR-500",
+    "description": "A carbon-plated racer for tempo days and race day. A rigid plate and rockered geometry push you toward toe-off faster than you'd expect.",
+    "specs": {
+      "weight": "198 g",
+      "drop": "8 mm",
+      "cushion": "Propulsive",
+      "upper": "Vaporweave mesh",
+      "outsole": "Carbon fiber plate",
+      "releaseYear": 2025
+    },
+    "stock": 8,
+    "rating": 4.9,
+    "reviewsCount": 189,
+    "featured": true,
+    "tags": [
+      "race-day",
+      "limited"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Forge Hangtime",
+    "brand": "FORGE",
+    "category": "Basketball",
+    "price": 189,
+    "salePrice": 159,
+    "colorway": "Grey / Neon",
+    "bgColor": "#26282B",
+    "accentColor": "#B6FF3B",
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sku": "FRG-HT-777",
+    "description": "Big-man support with a full-length air unit for landing impact after boxing out under the rim all game.",
+    "specs": {
+      "weight": "355 g",
+      "drop": "11 mm",
+      "cushion": "Max impact",
+      "upper": "Synthetic + mesh",
+      "outsole": "Wide-base traction",
+      "releaseYear": 2024
+    },
+    "stock": 11,
+    "rating": 4.7,
+    "reviewsCount": 143,
+    "featured": false,
+    "tags": [
+      "sale",
+      "big-man"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Strata Featherlight",
+    "brand": "STRATA",
+    "category": "Runners",
+    "price": 119,
+    "salePrice": null,
+    "colorway": "Ice Blue",
+    "bgColor": "#E4EEF3",
+    "accentColor": "#3F9AC2",
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sku": "STR-FL-233",
+    "description": "Their lightest trainer yet, stripped of anything that isn't earning its weight. A no-sew upper keeps hot spots away on tempo runs.",
+    "specs": {
+      "weight": "212 g",
+      "drop": "6 mm",
+      "cushion": "Light responsive",
+      "upper": "No-sew mesh",
+      "outsole": "Exposed foam pods",
+      "releaseYear": 2025
+    },
+    "stock": 25,
+    "rating": 4.6,
+    "reviewsCount": 96,
+    "featured": false,
+    "tags": [
+      "lightweight",
+      "everyday"
+    ]
+  }
+]
