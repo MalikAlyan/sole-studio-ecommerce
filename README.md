@@ -113,3 +113,17 @@ Context, controlled forms with validation, and a cohesive custom UI built from s
 (no UI kit). The JSON file store keeps the project runnable with zero database setup —
 swapping it for MongoDB/PostgreSQL would only require changes inside `server/utils/db.js`
 and the route handlers that call it.
+
+## 🌐 Live demo
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/MalikAlyan/sole-studio-ecommerce)
+
+Demo logins:  
+Admin: `demo@solestudio.dev` / `Demo123!`
+
+The demo runs on Render's free tier, so the first visit after a quiet period can take up to a minute to wake up, and demo data resets when the server restarts.
+
+### Deploying it yourself
+The repo includes a `render.yaml` blueprint. In production, Express serves the built React app and the API from one service:
+- `npm run build` installs both packages and builds `client/dist`
+- `npm start` runs the Express server, which serves `/api/*` and the React app

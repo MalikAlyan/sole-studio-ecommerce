@@ -6,5 +6,13 @@
     "password": "$2a$10$RxfTYm/AD9fzxlqIpS5ujunrgwXFK9t.vo53OBI3tQ2v2WuOYNVAC",
     "role": "admin",
     "createdAt": "2026-07-19T14:53:49.583Z"
+  },
+  {
+    "id": 2,
+    "name": "Demo Admin",
+    "email": "demo@solestudio.dev",
+    "password": "$2a$10$7HfPH/zA74MFV3ea1d7Wcudkz6fKa3TjvBv0YumQlPBtRCfdlEFhq",
+    "role": "admin",
+    "createdAt": "2026-12-07T00:00:00.000Z"
   }
 ]
