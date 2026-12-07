@@ -9,7 +9,7 @@ function authenticate(req, res, next) {
   }
 
   try {
-    const payload = jwt.verify(token, process.env.JWT_SECRET);
+    const payload = jwt.verify(token, process.env.JWT_SECRET || 'sole_studio_demo_secret_change_me');
     req.user = payload;
     next();
   } catch (err) {

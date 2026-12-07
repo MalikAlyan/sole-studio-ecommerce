@@ -1,7 +1,18 @@
 const fs = require('fs');
 const path = require('path');
 
-const DATA_DIR = path.join(__dirname, '..', 'data');
+// On Vercel the deployed code is read-only, so the bundled JSON data is copied
+// to the writable /tmp folder on first use. Demo data resets on each cold start.
+const SEED_DIR = path.join(__dirname, '..', 'data');
+const DATA_DIR = process.env.VERCEL ? path.join('/tmp', 'sole-studio-data') : SEED_DIR;
+if (process.env.VERCEL && !fs.existsSync(DATA_DIR)) {
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  if (fs.existsSync(SEED_DIR)) {
+    for (const f of fs.readdirSync(SEED_DIR)) {
+      if (f.endsWith('.json')) fs.copyFileSync(path.join(SEED_DIR, f), path.join(DATA_DIR, f));
+    }
+  }
+}
 
 function filePath(name) {
   return path.join(DATA_DIR, `${name}.json`);

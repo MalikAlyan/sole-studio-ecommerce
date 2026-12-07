@@ -44,6 +44,10 @@ app.use((err, req, res, next) => {
   res.status(500).json({ message: 'Something went wrong on the server.' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Sole Studio API running on http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Sole Studio API running on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
